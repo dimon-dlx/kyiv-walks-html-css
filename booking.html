@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Навчальна форма вибору маршруту й дати без введення контактних даних.">
+  <title>Пробна заявка | Кроки Києва</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="site">
+  <a class="skip" href="#content">До основного вмісту</a>
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__brand" href="index.html">Кроки Києва</a>
+      <nav class="site-nav" aria-label="Основна навігація">
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link">Головна</a></li>
+          <li><a href="routes.html" class="site-nav__link">Маршрути</a></li>
+          <li><a href="booking.html" class="site-nav__link site-nav__link--active" aria-current="page">Пробна заявка</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="page-layout container">
+    <main class="page-layout__main" id="content">
+      <section class="section">
+        <h1>Пробна заявка</h1>
+        <p>Форма демонструє HTML-перевірку й не оформлює бронювання. Використайте тестовий код.</p>
+        <p class="result" id="result" role="status">Дані пройшли перевірку форми.</p>
+        <form class="booking" action="booking.html#result" method="get">
+          <div class="booking__field">
+            <label for="route">Маршрут</label>
+            <select class="booking__control" id="route" name="route" required>
+              <option value="">Оберіть маршрут</option>
+              <option value="gate">Біля брами</option><option value="sofia">До Софії</option><option value="podil">До Подолу</option>
+            </select>
+          </div>
+          <div class="booking__field">
+            <label for="day">Дата прогулянки</label>
+            <input class="booking__control" id="day" name="day" type="date" required>
+          </div>
+          <div class="booking__field">
+            <label for="code">Тестовий код</label>
+            <input class="booking__control" id="code" name="code" pattern="[A-Z]{2}[0-9]{3}" aria-describedby="code-help" required>
+            <small id="code-help">Дві великі латинські літери й три цифри, наприклад WK123.</small>
+          </div>
+          <button class="button" type="submit">Перевірити заявку</button>
+        </form>
+      </section>
+    </main>
+    <aside class="note" aria-labelledby="note-title">
+      <h2 class="note__title" id="note-title">Підказка</h2>
+      <p>Оберіть маршрут і дату. У полі коду можна використати приклад WK123.</p>
+    </aside>
+  </div>
+  <footer class="site-footer">
+    <p class="site-footer__inner container">Кроки Києва · Навчальний вебпроєкт</p>
+  </footer>
+</body>
+</html>

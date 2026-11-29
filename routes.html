@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Три пішохідні маршрути Києвом з орієнтовним часом та початковою зупинкою.">
+  <title>Маршрути | Кроки Києва</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="site">
+  <a class="skip" href="#content">До основного вмісту</a>
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__brand" href="index.html">Кроки Києва</a>
+      <nav class="site-nav" aria-label="Основна навігація">
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link">Головна</a></li>
+          <li><a href="routes.html" class="site-nav__link site-nav__link--active" aria-current="page">Маршрути</a></li>
+          <li><a href="booking.html" class="site-nav__link">Пробна заявка</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="page-layout container">
+    <main class="page-layout__main" id="content">
+      <section class="section">
+        <h1>Піші маршрути</h1>
+        <p>Усі три маршрути можна пройти самостійно. Час орієнтовний і залежить від зупинок.</p>
+        <table class="times">
+          <caption class="times__caption">Маршрути і тривалість</caption>
+          <thead><tr><th scope="col">Маршрут</th><th scope="col">Початок</th><th scope="col">Час</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Біля брами</th><td>Золоті ворота</td><td>45 хв</td></tr>
+            <tr><th scope="row">До Софії</th><td>Золоті ворота</td><td>1 год</td></tr>
+            <tr><th scope="row">До Подолу</th><td>Михайлівська площа</td><td>2 год</td></tr>
+          </tbody>
+        </table>
+        <div class="route-grid">
+          <article class="route"><h2 class="route__title">Біля брами</h2><p>Пройдіть навколо Золотих воріт і зверніть у сусідні вулиці.</p></article>
+          <article class="route"><h2 class="route__title">До Софії</h2><p>Рухайтесь Володимирською до Софійської площі.</p></article>
+          <article class="route"><h2 class="route__title">До Подолу</h2><p>Спустіться Андріївським узвозом до Контрактової площі.</p></article>
+        </div>
+        <a class="button" href="booking.html">Спробувати форму</a>
+      </section>
+    </main>
+    <aside class="note" aria-labelledby="note-title">
+      <h2 class="note__title" id="note-title">Зручна зупинка</h2>
+      <p>Якщо часу мало, короткий маршрут біля брами легко завершити раніше.</p>
+    </aside>
+  </div>
+  <footer class="site-footer">
+    <p class="site-footer__inner container">Кроки Києва · Навчальний вебпроєкт</p>
+  </footer>
+</body>
+</html>
